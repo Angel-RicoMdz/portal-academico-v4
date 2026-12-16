@@ -112,3 +112,20 @@
 }
 
 
+
+/* Referencias bibliográficas de Arquitectura de Robots */
+#bibliografia .lista-referencias {
+  margin: 20px 0 0;
+  padding-left: 1.6rem;
+}
+#bibliografia .lista-referencias li {
+  padding-left: 0.35rem;
+  margin-bottom: 18px;
+  line-height: 1.75;
+  color: #334155;
+}
+#bibliografia .lista-referencias li:last-child { margin-bottom: 0; }
+#bibliografia #course-books:empty { display: none; }
+@media (max-width: 570px) {
+  #bibliografia .lista-referencias { padding-left: 1.25rem; }
+}
